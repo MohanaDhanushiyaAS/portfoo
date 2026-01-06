@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mohana Dhanushiya A S | Professional Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#fdfbfb,#e0f2fe,#fef3c7);
+    color:#1f2937;
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:90px 10% 70px;
+}
+
+.avatar{
+    width:95px;
+    height:95px;
+    border-radius:50%;
+    background: linear-gradient(135deg,#6366f1,#22d3ee,#f472b6);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:1.7rem;
+    font-weight:800;
+    margin:0 auto 25px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-12px)}
+    100%{transform:translateY(0)}
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:800;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#4b5563;
+}
+
+/* SECTIONS */
+section{
+    max-width:950px;
+    margin:35px auto;
+    padding:45px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 25px 45px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+section:hover{
+    transform:translateY(-6px);
+}
+
+section h2{
+    font-size:1.7rem;
+    margin-bottom:25px;
+    position:relative;
+}
+
+section h2::after{
+    content:"";
+    width:70px;
+    height:4px;
+    background:linear-gradient(90deg,#6366f1,#22d3ee,#f472b6);
+    position:absolute;
+    bottom:-10px;
+    left:0;
+    border-radius:4px;
+}
+
+section p{
+    line-height:1.9;
+    color:#374151;
+}
+
+/* INFO GRID */
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:20px;
+}
+
+.info-card{
+    background:#f9fafb;
+    padding:25px;
+    border-radius:15px;
+    border-left:6px solid #6366f1;
+    transition:.3s;
+}
+
+.info-card:hover{
+    background:#eef2ff;
+}
+
+/* SKILLS */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.skill{
+    background:#f3f4f6;
+    padding:14px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:500;
+    transition:.3s;
+}
+
+.skill:hover{
+    background:linear-gradient(135deg,#6366f1,#22d3ee);
+    color:white;
+}
+
+/* TIMELINE */
+.timeline{
+    border-left:4px solid #6366f1;
+    padding-left:25px;
+    margin-top:25px;
+}
+
+.timeline div{
+    margin-bottom:30px;
+    position:relative;
+}
+
+.timeline div::before{
+    content:"";
+    width:15px;
+    height:15px;
+    background:#6366f1;
+    border-radius:50%;
+    position:absolute;
+    left:-36px;
+    top:6px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:45px;
+    color:#6b7280;
+    font-size:0.95rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="avatar">MD</div>
+    <h1>Mohana Dhanushiya A S</h1>
+    <p>Professional Portfolio • Student • Aspiring Developer</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am Mohana Dhanushiya A S, a motivated student passionate about technology,
+        web development, and continuous learning. I enjoy building clean,
+        user-friendly digital experiences and improving my skills step by step.
+    </p>
+</section>
+
+<section>
+    <h2>College Information</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <strong>College Name</strong>
+            <p>PSGR Krishnamal College for Women</p>
+        </div>
+        <div class="info-card">
+            <strong>Field of Study</strong>
+            <p>Computer Science / Related Discipline</p>
+        </div>
+        <div class="info-card">
+            <strong>Academic Focus</strong>
+            <p>Programming, Web Technologies & Logical Thinking</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Internship</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <strong>Role</strong>
+            <p>Web Development Intern</p>
+        </div>
+        <div class="info-card">
+            <strong>Skills Gained</strong>
+            <p>HTML, CSS, JavaScript, Team Collaboration</p>
+        </div>
+        <div class="info-card">
+            <strong>Experience</strong>
+            <p>Worked on real-time tasks, improved coding and design skills</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <strong>Personal Portfolio Website</strong>
+            <p>Designed and developed a responsive personal portfolio</p>
+        </div>
+        <div class="info-card">
+            <strong>Mini Web Applications</strong>
+            <p>Created small interactive projects using HTML, CSS & JS</p>
+        </div>
+        <div class="info-card">
+            <strong>Academic Projects</strong>
+            <p>College-level projects focusing on logic and presentation</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Web Design</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<section>
+    <h2>Learning Journey</h2>
+    <div class="timeline">
+        <div><strong>2024</strong> – Began learning programming & web basics</div>
+        <div><strong>2025</strong> – Completed projects and internship</div>
+        <div><strong>2026</strong> – Building advanced skills and professional portfolio</div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: example@email.com</p>
+    <p>Location: India</p>
+</section>
+
+<footer>
+    © 2026 Mohana Dhanushiya A S | PSGR Krishnamal College for Women
+</footer>
+
+</body>
+</html>
